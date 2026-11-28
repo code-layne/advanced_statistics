@@ -213,9 +213,8 @@ them; see above).
   Unit 2's five lessons all have one. Units 4–9 have no `slides/` directory at all
   (54 lessons).
 - **Unit 4 has no `sample_test` / `sample_test_key`** — the only unit without one.
-- **Title drift between lesson plans and unit covers** in three places; the cover text is
+- **Title drift between lesson plans and unit covers** in two places; the cover text is
   used above:
-  - 1.10 — cover: "The Normal Distribution and z-Scores"; plan: "The Normal Distribution"
   - 7.1 — cover: "Should I Worry About Error?"; plan: "Why Should I Worry About Error?"
   - 8.2 — cover: "Setting Up a Chi-Square Goodness of Fit Test"; plan: "Setting Up a
     Chi-Square Test for Goodness of Fit"
