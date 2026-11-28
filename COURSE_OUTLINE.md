@@ -9,7 +9,7 @@ Titles and focus lines are taken from each unit's cover sheet
 | --- | --- | ---: | --- |
 | 1 | Exploring One-Variable Data | 8 | yes |
 | 2 | Exploring Two-Variable Data | 5 | yes |
-| 3 | Collecting Data | 7 | yes |
+| 3 | Collecting Data | 5 | yes |
 | 4 | Probability, Random Variables, and Probability Distributions | 12 | **no** |
 | 5 | Sampling Distributions | 8 | yes |
 | 6 | Inference for Categorical Data: Proportions | 11 | yes |
@@ -211,7 +211,7 @@ them; see above).
 
 - **Slide decks exist for 18 of 72 lessons.** All of Unit 1 and Unit 3 have `slides/`;
   Unit 2's five lessons all have one. Units 4–9 have no `slides/` directory at all
-  (56 lessons).
+  (54 lessons).
 - **Unit 4 has no `sample_test` / `sample_test_key`** — the only unit without one.
 - **Title drift between lesson plans and unit covers** in three places; the cover text is
   used above:

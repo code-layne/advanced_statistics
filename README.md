@@ -128,7 +128,7 @@ make                              # all five products for every lesson
 make -C unit01/lesson03 all       # just one lesson
 make -C unit01/lesson03 slides    # both slide forms (PDF + PPTX)
 make -C unit01 student            # unit01_student.pdf (+ the keys it aligns against)
-make -C semester1/tests           # the Semester 1 final, practice final, study guide
+make -C semester1/tests all && make -C semester1/test_keys all   # Semester 1 final + keys
 make student                      # curriculum_student.pdf
 make key                          # curriculum_key.pdf
 make check-names                  # fail if any graded document carries a name line

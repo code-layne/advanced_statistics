@@ -1,7 +1,7 @@
 # Root Makefile — delegates to unit sub-makes and stitches the full curriculum.
 #
 # Targets:
-#   all        build all four work products for every lesson, across all units
+#   all        build all five work products for every lesson, across all units
 #   student    build + merge per-unit student packets, then curriculum_student.pdf
 #   key        build + merge per-unit key packets,     then curriculum_key.pdf
 #   clean      remove compiled output for all units
@@ -16,9 +16,9 @@
 #   release    make release UNIT=unit02 → package + publish as GitHub Release unit02-vN (public)
 #
 # Only the student and key packets aggregate to this level. Each lesson's other
-# two products — lessonYY_plan.pdf and lessonYY_slides.pdf — stay in
-# target/compiled/unitXX/; they are per-lesson teacher artifacts, not something
-# to bind into one document.
+# three products — lessonYY_plan.pdf, lessonYY_slides.pdf and lessonYY_slides.pptx —
+# stay in target/compiled/unitXX/; they are per-lesson teacher artifacts, not
+# something to bind into one document.
 
 COMPILED_DIR := target/compiled
 
